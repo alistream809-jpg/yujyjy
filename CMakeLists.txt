@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(MotionX LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_AUTORCC ON)
+find_package(Qt6 REQUIRED COMPONENTS Widgets Xml OpenGL)
+add_executable(MotionX WIN32 main.cpp effects.qrc)
+target_link_libraries(MotionX PRIVATE Qt6::Widgets Qt6::Xml Qt6::OpenGL)
